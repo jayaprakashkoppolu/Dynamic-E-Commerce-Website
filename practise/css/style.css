@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* Background Animation */
+
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    animation: float 8s infinite ease-in-out;
+}
+
+.circle1 {
+    width: 250px;
+    height: 250px;
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    top: 10%;
+    left: 10%;
+}
+
+.circle2 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    bottom: 10%;
+    right: 10%;
+    animation-delay: 2s;
+}
+
+.circle3 {
+    width: 120px;
+    height: 120px;
+    background: #a18cd1;
+    top: 60%;
+    left: 25%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-40px) scale(1.1);
+    }
+}
+
+/* Login Container */
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    padding: 20px;
+    animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Login Card */
+
+.login-card {
+    padding: 40px 35px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    color: white;
+    transition: transform 0.4s;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Logo */
+
+.logo {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.logo span {
+    color: #ffb347;
+}
+
+/* Heading */
+
+h2 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #ddd;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+/* Input Fields */
+
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 12px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 8px;
+    outline: none;
+    color: white;
+    font-size: 14px;
+}
+
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    color: #ddd;
+    pointer-events: none;
+    transition: 0.3s;
+    font-size: 13px;
+}
+
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+    top: -10px;
+    left: 10px;
+    font-size: 11px;
+    background: #243b55;
+    padding: 0 5px;
+    color: #ffb347;
+}
+
+.password-group input {
+    padding-right: 55px;
+}
+
+#togglePassword {
+    position: absolute;
+    right: 12px;
+    top: 14px;
+    font-size: 12px;
+    cursor: pointer;
+    color: #ffb347;
+}
+
+/* Options */
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.options a,
+.register a {
+    color: #ffb347;
+    text-decoration: none;
+}
+
+.options a:hover,
+.register a:hover {
+    text-decoration: underline;
+}
+
+/* Login Button */
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    transform: scale(1.04);
+    box-shadow: 0 8px 25px rgba(221, 36, 118, 0.4);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Message */
+
+#message {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 15px;
+}
+#m{
+    text-align: center;
+    font-size: 12px;
+    margin-top: 15px;
+
+}
+
+/* Register */
+
+.register {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 25px;
+    color: #ddd;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 35px 22px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .circle1 {
+        width: 160px;
+        height: 160px;
+    }
+
+    .circle2 {
+        width: 140px;
+        height: 140px;
+    }
+}

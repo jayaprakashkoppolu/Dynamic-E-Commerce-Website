@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Products</title>
+
+    <link rel="stylesheet" href="/css/product.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            Shop<span>Ease.</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#">About</a>
+        </div>
+
+        <button class="cart-button" id="cartToggle">
+
+            🛒 Cart
+
+            <span id="cartCount">0</span>
+
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div>
+            <h1>Discover Your Style</h1>
+
+            <p>
+                Find the best products at amazing prices.
+                Shop your favorites today!
+            </p>
+
+            <a href="#products" class="shop-btn">
+                Shop Now
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS SECTION -->
+
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+
+            <h2>Our Products</h2>
+
+            <p>Explore our latest collections</p>
+
+        </div>
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+        </div>
+
+        <div id="loading" class="loading">
+            Loading products...
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+
+        <div class="products-container" id="productsContainer">
+
+            <!-- Products will be loaded from API -->
+
+        </div>
+
+    </section>
+
+
+    <!-- CART OVERLAY -->
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+
+    <!-- SHOPPING CART SIDEBAR -->
+
+    <div class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+
+            <h2>Shopping Cart 🛒</h2>
+
+            <button id="closeCart" class="close-cart">
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- CART ITEMS -->
+
+        <div class="cart-items" id="cartItems">
+
+            <p class="empty-cart">
+                Your cart is empty!
+            </p>
+
+        </div>
+
+
+        <!-- CART FOOTER -->
+
+        <div class="cart-footer">
+
+            <div class="subtotal">
+
+                <span>Subtotal</span>
+
+                <span id="subtotal">₹0.00</span>
+
+            </div>
+
+            <div class="shipping">
+
+                <span>Shipping</span>
+
+                <span id="shipping">₹0.00</span>
+
+            </div>
+
+            <div class="total">
+
+                <span>Total Amount</span>
+
+                <span id="totalAmount">₹0.00</span>
+
+            </div>
+
+
+            <button class="checkout-btn" id="paymentBtn">
+                Proceed to Pay
+            </button>
+            <div class="overlay" id="paymentOverlay">
+              <div class="bottom-sheet">
+
+               <div class="success-icon">✓</div>
+
+              <h2>Payment Successful!</h2>
+              <p>Your payment has been completed.</p>
+              <button id="remove">Done</button>
+             </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="/script/product.js"></script>
+
+</body>
+
+</html>
